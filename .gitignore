@@ -1,0 +1,15 @@
+__pycache__/
+tests/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.env
+.venv/
+venv/
+.DS_Store
+meta/*
+pages/*
