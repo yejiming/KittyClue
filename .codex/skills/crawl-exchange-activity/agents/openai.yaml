@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crawl Exchange Activity"
+  short_description: "Crawl exchange activity announcements"
+  default_prompt: "Use $crawl-exchange-activity to crawl and extract supported exchange activity announcement pages from the exchanges and URLs the user provides."
